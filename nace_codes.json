@@ -1,0 +1,3077 @@
+[
+  {
+    "code": "A0111",
+    "label": "Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses",
+    "slug": "a0111"
+  },
+  {
+    "code": "A0112",
+    "label": "Culture du riz",
+    "slug": "a0112"
+  },
+  {
+    "code": "A0113",
+    "label": "Culture de légumes, de melons, de racines et de tubercules",
+    "slug": "a0113"
+  },
+  {
+    "code": "A0114",
+    "label": "Culture de la canne à sucre",
+    "slug": "a0114"
+  },
+  {
+    "code": "A0115",
+    "label": "Culture du tabac",
+    "slug": "a0115"
+  },
+  {
+    "code": "A0116",
+    "label": "Culture de plantes à fibres",
+    "slug": "a0116"
+  },
+  {
+    "code": "A0119",
+    "label": "Autres cultures non permanentes",
+    "slug": "a0119"
+  },
+  {
+    "code": "A0121",
+    "label": "Culture de la vigne",
+    "slug": "a0121"
+  },
+  {
+    "code": "A0122",
+    "label": "Culture de fruits tropicaux et subtropicaux",
+    "slug": "a0122"
+  },
+  {
+    "code": "A0123",
+    "label": "Culture d'agrumes",
+    "slug": "a0123"
+  },
+  {
+    "code": "A0124",
+    "label": "Culture de fruits à pépins et à noyau",
+    "slug": "a0124"
+  },
+  {
+    "code": "A0125",
+    "label": "Culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque",
+    "slug": "a0125"
+  },
+  {
+    "code": "A0126",
+    "label": "Culture de fruits oléagineux",
+    "slug": "a0126"
+  },
+  {
+    "code": "A0127",
+    "label": "Culture de plantes à boissons",
+    "slug": "a0127"
+  },
+  {
+    "code": "A0128",
+    "label": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",
+    "slug": "a0128"
+  },
+  {
+    "code": "A0129",
+    "label": "Autres cultures permanentes",
+    "slug": "a0129"
+  },
+  {
+    "code": "A0130",
+    "label": "Reproduction de plantes",
+    "slug": "a0130"
+  },
+  {
+    "code": "A0141",
+    "label": "Élevage de vaches laitières",
+    "slug": "a0141"
+  },
+  {
+    "code": "A0142",
+    "label": "Élevage d'autres bovins et de buffles",
+    "slug": "a0142"
+  },
+  {
+    "code": "A0143",
+    "label": "Élevage de chevaux et d'autres équidés",
+    "slug": "a0143"
+  },
+  {
+    "code": "A0144",
+    "label": "Élevage de chameaux et d'autres camélidés",
+    "slug": "a0144"
+  },
+  {
+    "code": "A0145",
+    "label": "Élevage d'ovins et de caprins",
+    "slug": "a0145"
+  },
+  {
+    "code": "A0146",
+    "label": "Élevage de porcins",
+    "slug": "a0146"
+  },
+  {
+    "code": "A0147",
+    "label": "Élevage de volailles",
+    "slug": "a0147"
+  },
+  {
+    "code": "A0149",
+    "label": "Élevage d'autres animaux",
+    "slug": "a0149"
+  },
+  {
+    "code": "A0150",
+    "label": "Culture et élevage associés",
+    "slug": "a0150"
+  },
+  {
+    "code": "A0161",
+    "label": "Activités de soutien aux cultures",
+    "slug": "a0161"
+  },
+  {
+    "code": "A0162",
+    "label": "Activités de soutien à la production animale",
+    "slug": "a0162"
+  },
+  {
+    "code": "A0163",
+    "label": "Traitement primaire des récoltes",
+    "slug": "a0163"
+  },
+  {
+    "code": "A0164",
+    "label": "Traitement des semences",
+    "slug": "a0164"
+  },
+  {
+    "code": "A0170",
+    "label": "Chasse, piégeage et services annexes",
+    "slug": "a0170"
+  },
+  {
+    "code": "A0210",
+    "label": "Sylviculture et autres activités forestières",
+    "slug": "a0210"
+  },
+  {
+    "code": "A0220",
+    "label": "Exploitation forestière",
+    "slug": "a0220"
+  },
+  {
+    "code": "A0230",
+    "label": "Récolte de produits forestiers non ligneux poussant à l'état sauvage",
+    "slug": "a0230"
+  },
+  {
+    "code": "A0240",
+    "label": "Services de soutien à l'exploitation forestière",
+    "slug": "a0240"
+  },
+  {
+    "code": "A0311",
+    "label": "Pêche en mer",
+    "slug": "a0311"
+  },
+  {
+    "code": "A0312",
+    "label": "Pêche en eau douce",
+    "slug": "a0312"
+  },
+  {
+    "code": "A0321",
+    "label": "Aquaculture en mer",
+    "slug": "a0321"
+  },
+  {
+    "code": "A0322",
+    "label": "Aquaculture en eau douce",
+    "slug": "a0322"
+  },
+  {
+    "code": "B0510",
+    "label": "Extraction de houille",
+    "slug": "b0510"
+  },
+  {
+    "code": "B0520",
+    "label": "Extraction de lignite",
+    "slug": "b0520"
+  },
+  {
+    "code": "B0610",
+    "label": "Extraction de pétrole brut",
+    "slug": "b0610"
+  },
+  {
+    "code": "B0620",
+    "label": "Extraction de gaz naturel",
+    "slug": "b0620"
+  },
+  {
+    "code": "B0710",
+    "label": "Extraction de minerais de fer",
+    "slug": "b0710"
+  },
+  {
+    "code": "B0721",
+    "label": "Extraction de minerais d'uranium et de thorium",
+    "slug": "b0721"
+  },
+  {
+    "code": "B0729",
+    "label": "Extraction d'autres minerais de métaux non ferreux",
+    "slug": "b0729"
+  },
+  {
+    "code": "B0811",
+    "label": "Extraction de pierres ornementales et de construction, de calcaire industriel, de gypse, de craie et d'ardoise",
+    "slug": "b0811"
+  },
+  {
+    "code": "B0812",
+    "label": "Exploitation de gravières et sablières, extraction d’argiles et de kaolin",
+    "slug": "b0812"
+  },
+  {
+    "code": "B0891",
+    "label": "Extraction des minéraux chimiques et d'engrais minéraux",
+    "slug": "b0891"
+  },
+  {
+    "code": "B0892",
+    "label": "Extraction de tourbe",
+    "slug": "b0892"
+  },
+  {
+    "code": "B0893",
+    "label": "Production de sel",
+    "slug": "b0893"
+  },
+  {
+    "code": "B0899",
+    "label": "Autres activités extractives n.c.a.",
+    "slug": "b0899"
+  },
+  {
+    "code": "B0910",
+    "label": "Activités de soutien à l'extraction d'hydrocarbures",
+    "slug": "b0910"
+  },
+  {
+    "code": "B0990",
+    "label": "Activités de soutien aux autres industries extractives",
+    "slug": "b0990"
+  },
+  {
+    "code": "C1011",
+    "label": "Transformation et conservation de la viande de boucherie",
+    "slug": "c1011"
+  },
+  {
+    "code": "C1012",
+    "label": "Transformation et conservation de la viande de volaille",
+    "slug": "c1012"
+  },
+  {
+    "code": "C1013",
+    "label": "Préparation de produits à base de viande",
+    "slug": "c1013"
+  },
+  {
+    "code": "C1020",
+    "label": "Transformation et conservation de poisson, de crustacés et de mollusques",
+    "slug": "c1020"
+  },
+  {
+    "code": "C1031",
+    "label": "Transformation et conservation de pommes de terre",
+    "slug": "c1031"
+  },
+  {
+    "code": "C1032",
+    "label": "Préparation de jus de fruits et légumes",
+    "slug": "c1032"
+  },
+  {
+    "code": "C1039",
+    "label": "Autre transformation et conservation de fruits et légumes",
+    "slug": "c1039"
+  },
+  {
+    "code": "C1041",
+    "label": "Fabrication d'huiles et graisses",
+    "slug": "c1041"
+  },
+  {
+    "code": "C1042",
+    "label": "Fabrication de margarine et graisses comestibles similaires",
+    "slug": "c1042"
+  },
+  {
+    "code": "C1051",
+    "label": "Exploitation de laiteries et fabrication de fromage",
+    "slug": "c1051"
+  },
+  {
+    "code": "C1052",
+    "label": "Fabrication de glaces et sorbets",
+    "slug": "c1052"
+  },
+  {
+    "code": "C1061",
+    "label": "Travail des grains",
+    "slug": "c1061"
+  },
+  {
+    "code": "C1062",
+    "label": "Fabrication de produits amylacés",
+    "slug": "c1062"
+  },
+  {
+    "code": "C1071",
+    "label": "Fabrication de pain et de pâtisserie fraîche",
+    "slug": "c1071"
+  },
+  {
+    "code": "C1072",
+    "label": "Fabrication de biscuits, biscottes et pâtisseries de conservation",
+    "slug": "c1072"
+  },
+  {
+    "code": "C1073",
+    "label": "Fabrication de pâtes alimentaires",
+    "slug": "c1073"
+  },
+  {
+    "code": "C1081",
+    "label": "Fabrication de sucre",
+    "slug": "c1081"
+  },
+  {
+    "code": "C1082",
+    "label": "Fabrication de cacao, chocolat et de produits de confiserie",
+    "slug": "c1082"
+  },
+  {
+    "code": "C1083",
+    "label": "Transformation du thé et du café",
+    "slug": "c1083"
+  },
+  {
+    "code": "C1084",
+    "label": "Fabrication de condiments et assaisonnements",
+    "slug": "c1084"
+  },
+  {
+    "code": "C1085",
+    "label": "Fabrication de plats préparés",
+    "slug": "c1085"
+  },
+  {
+    "code": "C1086",
+    "label": "Fabrication d'aliments homogénéisés et diététiques",
+    "slug": "c1086"
+  },
+  {
+    "code": "C1089",
+    "label": "Fabrication d'autres produits alimentaires n.c.a.",
+    "slug": "c1089"
+  },
+  {
+    "code": "C1091",
+    "label": "Fabrication d'aliments pour animaux de ferme",
+    "slug": "c1091"
+  },
+  {
+    "code": "C1092",
+    "label": "Fabrication d'aliments pour animaux de compagnie",
+    "slug": "c1092"
+  },
+  {
+    "code": "C1101",
+    "label": "Production de boissons alcooliques distillées",
+    "slug": "c1101"
+  },
+  {
+    "code": "C1102",
+    "label": "Production de vin (de raisin)",
+    "slug": "c1102"
+  },
+  {
+    "code": "C1103",
+    "label": "Fabrication de cidre et de vins de fruits",
+    "slug": "c1103"
+  },
+  {
+    "code": "C1104",
+    "label": "Production d'autres boissons fermentées non distillées",
+    "slug": "c1104"
+  },
+  {
+    "code": "C1105",
+    "label": "Fabrication de bière",
+    "slug": "c1105"
+  },
+  {
+    "code": "C1106",
+    "label": "Fabrication de malt",
+    "slug": "c1106"
+  },
+  {
+    "code": "C1107",
+    "label": "Industrie des eaux minérales et autres eaux embouteillées et des boissons rafraîchissantes",
+    "slug": "c1107"
+  },
+  {
+    "code": "C1200",
+    "label": "Fabrication de produits à base de tabac",
+    "slug": "c1200"
+  },
+  {
+    "code": "C1310",
+    "label": "Préparation de fibres textiles et filature",
+    "slug": "c1310"
+  },
+  {
+    "code": "C1320",
+    "label": "Tissage",
+    "slug": "c1320"
+  },
+  {
+    "code": "C1330",
+    "label": "Ennoblissement textile",
+    "slug": "c1330"
+  },
+  {
+    "code": "C1391",
+    "label": "Fabrication d'étoffes à mailles",
+    "slug": "c1391"
+  },
+  {
+    "code": "C1392",
+    "label": "Fabrication d'articles textiles, sauf habillement",
+    "slug": "c1392"
+  },
+  {
+    "code": "C1393",
+    "label": "Fabrication de tapis et moquettes",
+    "slug": "c1393"
+  },
+  {
+    "code": "C1394",
+    "label": "Fabrication de ficelles, cordes et filets",
+    "slug": "c1394"
+  },
+  {
+    "code": "C1395",
+    "label": "Fabrication de non-tissés, sauf habillement",
+    "slug": "c1395"
+  },
+  {
+    "code": "C1396",
+    "label": "Fabrication d'autres textiles techniques et industriels",
+    "slug": "c1396"
+  },
+  {
+    "code": "C1399",
+    "label": "Fabrication d'autres textiles n.c.a.",
+    "slug": "c1399"
+  },
+  {
+    "code": "C1411",
+    "label": "Fabrication de vêtements en cuir",
+    "slug": "c1411"
+  },
+  {
+    "code": "C1412",
+    "label": "Fabrication de vêtements de travail",
+    "slug": "c1412"
+  },
+  {
+    "code": "C1413",
+    "label": "Fabrication de vêtements de dessus",
+    "slug": "c1413"
+  },
+  {
+    "code": "C1414",
+    "label": "Fabrication de vêtements de dessous",
+    "slug": "c1414"
+  },
+  {
+    "code": "C1419",
+    "label": "Fabrication d'autres vêtements et accessoires",
+    "slug": "c1419"
+  },
+  {
+    "code": "C1420",
+    "label": "Fabrication d'articles en fourrure",
+    "slug": "c1420"
+  },
+  {
+    "code": "C1431",
+    "label": "Fabrication d'articles chaussants à mailles",
+    "slug": "c1431"
+  },
+  {
+    "code": "C1439",
+    "label": "Fabrication d'autres articles à mailles",
+    "slug": "c1439"
+  },
+  {
+    "code": "C1511",
+    "label": "Apprêt et tannage des cuirs ; préparation et teinture des fourrures",
+    "slug": "c1511"
+  },
+  {
+    "code": "C1512",
+    "label": "Fabrication d'articles de voyage, de maroquinerie et de sellerie",
+    "slug": "c1512"
+  },
+  {
+    "code": "C1520",
+    "label": "Fabrication de chaussures",
+    "slug": "c1520"
+  },
+  {
+    "code": "C1610",
+    "label": "Sciage et rabotage du bois",
+    "slug": "c1610"
+  },
+  {
+    "code": "C1621",
+    "label": "Fabrication de placage et de panneaux de bois",
+    "slug": "c1621"
+  },
+  {
+    "code": "C1622",
+    "label": "Fabrication de parquets assemblés",
+    "slug": "c1622"
+  },
+  {
+    "code": "C1623",
+    "label": "Fabrication de charpentes et d'autres menuiseries",
+    "slug": "c1623"
+  },
+  {
+    "code": "C1624",
+    "label": "Fabrication d'emballages en bois",
+    "slug": "c1624"
+  },
+  {
+    "code": "C1629",
+    "label": "Fabrication d'objets divers en bois ; fabrication d'objets en liège, vannerie et sparterie",
+    "slug": "c1629"
+  },
+  {
+    "code": "C1711",
+    "label": "Fabrication de pâte à papier",
+    "slug": "c1711"
+  },
+  {
+    "code": "C1712",
+    "label": "Fabrication de papier et de carton",
+    "slug": "c1712"
+  },
+  {
+    "code": "C1721",
+    "label": "Fabrication de papier et carton ondulés et d'emballages en papier ou en carton",
+    "slug": "c1721"
+  },
+  {
+    "code": "C1722",
+    "label": "Fabrication d'articles en papier à usage sanitaire ou domestique",
+    "slug": "c1722"
+  },
+  {
+    "code": "C1723",
+    "label": "Fabrication d'articles de papeterie",
+    "slug": "c1723"
+  },
+  {
+    "code": "C1724",
+    "label": "Fabrication de papiers peints",
+    "slug": "c1724"
+  },
+  {
+    "code": "C1729",
+    "label": "Fabrication d'autres articles en papier ou en carton",
+    "slug": "c1729"
+  },
+  {
+    "code": "C1811",
+    "label": "Imprimerie de journaux",
+    "slug": "c1811"
+  },
+  {
+    "code": "C1812",
+    "label": "Autre imprimerie (labeur)",
+    "slug": "c1812"
+  },
+  {
+    "code": "C1813",
+    "label": "Activités de pré-presse",
+    "slug": "c1813"
+  },
+  {
+    "code": "C1814",
+    "label": "Reliure et activités connexes",
+    "slug": "c1814"
+  },
+  {
+    "code": "C1820",
+    "label": "Reproduction d'enregistrements",
+    "slug": "c1820"
+  },
+  {
+    "code": "C1910",
+    "label": "Cokéfaction",
+    "slug": "c1910"
+  },
+  {
+    "code": "C1920",
+    "label": "Raffinage du pétrole",
+    "slug": "c1920"
+  },
+  {
+    "code": "C2011",
+    "label": "Fabrication de gaz industriels",
+    "slug": "c2011"
+  },
+  {
+    "code": "C2012",
+    "label": "Fabrication de colorants et de pigments",
+    "slug": "c2012"
+  },
+  {
+    "code": "C2013",
+    "label": "Fabrication d'autres produits chimiques inorganiques de base",
+    "slug": "c2013"
+  },
+  {
+    "code": "C2014",
+    "label": "Fabrication d'autres produits chimiques organiques de base",
+    "slug": "c2014"
+  },
+  {
+    "code": "C2015",
+    "label": "Fabrication de produits azotés et d'engrais",
+    "slug": "c2015"
+  },
+  {
+    "code": "C2016",
+    "label": "Fabrication de matières plastiques de base",
+    "slug": "c2016"
+  },
+  {
+    "code": "C2017",
+    "label": "Fabrication de caoutchouc synthétique",
+    "slug": "c2017"
+  },
+  {
+    "code": "C2020",
+    "label": "Fabrication de pesticides et d’autres produits agrochimiques",
+    "slug": "c2020"
+  },
+  {
+    "code": "C2030",
+    "label": "Fabrication de peintures, vernis, encres et mastics",
+    "slug": "c2030"
+  },
+  {
+    "code": "C2041",
+    "label": "Fabrication de savons, détergents et produits d'entretien",
+    "slug": "c2041"
+  },
+  {
+    "code": "C2042",
+    "label": "Fabrication de parfums et de produits pour la toilette",
+    "slug": "c2042"
+  },
+  {
+    "code": "C2051",
+    "label": "Fabrication de produits explosifs",
+    "slug": "c2051"
+  },
+  {
+    "code": "C2052",
+    "label": "Fabrication de colles",
+    "slug": "c2052"
+  },
+  {
+    "code": "C2053",
+    "label": "Fabrication d'huiles essentielles",
+    "slug": "c2053"
+  },
+  {
+    "code": "C2059",
+    "label": "Fabrication d'autres produits chimiques n.c.a.",
+    "slug": "c2059"
+  },
+  {
+    "code": "C2060",
+    "label": "Fabrication de fibres artificielles ou synthétiques",
+    "slug": "c2060"
+  },
+  {
+    "code": "C2110",
+    "label": "Fabrication de produits pharmaceutiques de base",
+    "slug": "c2110"
+  },
+  {
+    "code": "C2120",
+    "label": "Fabrication de préparations pharmaceutiques",
+    "slug": "c2120"
+  },
+  {
+    "code": "C2211",
+    "label": "Fabrication et rechapage de pneumatiques",
+    "slug": "c2211"
+  },
+  {
+    "code": "C2219",
+    "label": "Fabrication d'autres articles en caoutchouc",
+    "slug": "c2219"
+  },
+  {
+    "code": "C2221",
+    "label": "Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",
+    "slug": "c2221"
+  },
+  {
+    "code": "C2222",
+    "label": "Fabrication d'emballages en matières plastiques",
+    "slug": "c2222"
+  },
+  {
+    "code": "C2223",
+    "label": "Fabrication d'éléments en matières plastiques pour la construction",
+    "slug": "c2223"
+  },
+  {
+    "code": "C2229",
+    "label": "Fabrication d'autres articles en matières plastiques",
+    "slug": "c2229"
+  },
+  {
+    "code": "C2311",
+    "label": "Fabrication de verre plat",
+    "slug": "c2311"
+  },
+  {
+    "code": "C2312",
+    "label": "Façonnage et transformation du verre plat",
+    "slug": "c2312"
+  },
+  {
+    "code": "C2313",
+    "label": "Fabrication de verre creux",
+    "slug": "c2313"
+  },
+  {
+    "code": "C2314",
+    "label": "Fabrication de fibres de verre",
+    "slug": "c2314"
+  },
+  {
+    "code": "C2319",
+    "label": "Fabrication et façonnage d'autres articles en verre, y compris verre technique",
+    "slug": "c2319"
+  },
+  {
+    "code": "C2320",
+    "label": "Fabrication de produits réfractaires",
+    "slug": "c2320"
+  },
+  {
+    "code": "C2331",
+    "label": "Fabrication de carreaux en céramique",
+    "slug": "c2331"
+  },
+  {
+    "code": "C2332",
+    "label": "Fabrication de briques, tuiles et produits de construction, en terre cuite",
+    "slug": "c2332"
+  },
+  {
+    "code": "C2341",
+    "label": "Fabrication d'articles céramiques à usage domestique ou ornemental",
+    "slug": "c2341"
+  },
+  {
+    "code": "C2342",
+    "label": "Fabrication d'appareils sanitaires en céramique",
+    "slug": "c2342"
+  },
+  {
+    "code": "C2343",
+    "label": "Fabrication d'isolateurs et pièces isolantes en céramique",
+    "slug": "c2343"
+  },
+  {
+    "code": "C2344",
+    "label": "Fabrication d'autres produits céramiques à usage technique",
+    "slug": "c2344"
+  },
+  {
+    "code": "C2349",
+    "label": "Fabrication d'autres produits céramiques",
+    "slug": "c2349"
+  },
+  {
+    "code": "C2351",
+    "label": "Fabrication de ciment",
+    "slug": "c2351"
+  },
+  {
+    "code": "C2352",
+    "label": "Fabrication de chaux et plâtre",
+    "slug": "c2352"
+  },
+  {
+    "code": "C2361",
+    "label": "Fabrication d'éléments en béton pour la construction",
+    "slug": "c2361"
+  },
+  {
+    "code": "C2362",
+    "label": "Fabrication d'éléments en plâtre pour la construction",
+    "slug": "c2362"
+  },
+  {
+    "code": "C2363",
+    "label": "Fabrication de béton prêt à l'emploi",
+    "slug": "c2363"
+  },
+  {
+    "code": "C2364",
+    "label": "Fabrication de mortiers et bétons secs",
+    "slug": "c2364"
+  },
+  {
+    "code": "C2365",
+    "label": "Fabrication d'ouvrages en fibre-ciment",
+    "slug": "c2365"
+  },
+  {
+    "code": "C2369",
+    "label": "Fabrication d'autres ouvrages en béton, en ciment ou en plâtre",
+    "slug": "c2369"
+  },
+  {
+    "code": "C2370",
+    "label": "Taille, façonnage et finissage de pierres",
+    "slug": "c2370"
+  },
+  {
+    "code": "C2391",
+    "label": "Fabrication de produits abrasifs",
+    "slug": "c2391"
+  },
+  {
+    "code": "C2399",
+    "label": "Fabrication d'autres produits minéraux non métalliques n.c.a.",
+    "slug": "c2399"
+  },
+  {
+    "code": "C2410",
+    "label": "Sidérurgie",
+    "slug": "c2410"
+  },
+  {
+    "code": "C2420",
+    "label": "Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",
+    "slug": "c2420"
+  },
+  {
+    "code": "C2431",
+    "label": "Étirage à froid de barres",
+    "slug": "c2431"
+  },
+  {
+    "code": "C2432",
+    "label": "Laminage à froid de feuillards",
+    "slug": "c2432"
+  },
+  {
+    "code": "C2433",
+    "label": "Profilage à froid par formage ou pliage",
+    "slug": "c2433"
+  },
+  {
+    "code": "C2434",
+    "label": "Tréfilage à froid",
+    "slug": "c2434"
+  },
+  {
+    "code": "C2441",
+    "label": "Production de métaux précieux",
+    "slug": "c2441"
+  },
+  {
+    "code": "C2442",
+    "label": "Métallurgie de l'aluminium",
+    "slug": "c2442"
+  },
+  {
+    "code": "C2443",
+    "label": "Métallurgie du plomb, du zinc ou de l'étain",
+    "slug": "c2443"
+  },
+  {
+    "code": "C2444",
+    "label": "Métallurgie du cuivre",
+    "slug": "c2444"
+  },
+  {
+    "code": "C2445",
+    "label": "Métallurgie des autres métaux non ferreux",
+    "slug": "c2445"
+  },
+  {
+    "code": "C2446",
+    "label": "Élaboration et transformation de matières nucléaires",
+    "slug": "c2446"
+  },
+  {
+    "code": "C2451",
+    "label": "Fonderie de fonte",
+    "slug": "c2451"
+  },
+  {
+    "code": "C2452",
+    "label": "Fonderie d'acier",
+    "slug": "c2452"
+  },
+  {
+    "code": "C2453",
+    "label": "Fonderie de métaux légers",
+    "slug": "c2453"
+  },
+  {
+    "code": "C2454",
+    "label": "Fonderie d'autres métaux non ferreux",
+    "slug": "c2454"
+  },
+  {
+    "code": "C2511",
+    "label": "Fabrication de structures métalliques et de parties de structures",
+    "slug": "c2511"
+  },
+  {
+    "code": "C2512",
+    "label": "Fabrication de portes et fenêtres en métal",
+    "slug": "c2512"
+  },
+  {
+    "code": "C2521",
+    "label": "Fabrication de radiateurs et de chaudières pour le chauffage central",
+    "slug": "c2521"
+  },
+  {
+    "code": "C2529",
+    "label": "Fabrication d'autres réservoirs, citernes et conteneurs métalliques",
+    "slug": "c2529"
+  },
+  {
+    "code": "C2530",
+    "label": "Fabrication de générateurs de vapeur, à l'exception des chaudières pour le chauffage central",
+    "slug": "c2530"
+  },
+  {
+    "code": "C2540",
+    "label": "Fabrication d'armes et de munitions",
+    "slug": "c2540"
+  },
+  {
+    "code": "C2550",
+    "label": "Forge, emboutissage, estampage ; métallurgie des poudres",
+    "slug": "c2550"
+  },
+  {
+    "code": "C2561",
+    "label": "Traitement et revêtement des métaux",
+    "slug": "c2561"
+  },
+  {
+    "code": "C2562",
+    "label": "Usinage",
+    "slug": "c2562"
+  },
+  {
+    "code": "C2571",
+    "label": "Fabrication de coutellerie",
+    "slug": "c2571"
+  },
+  {
+    "code": "C2572",
+    "label": "Fabrication de serrures et de ferrures",
+    "slug": "c2572"
+  },
+  {
+    "code": "C2573",
+    "label": "Fabrication d'outillage",
+    "slug": "c2573"
+  },
+  {
+    "code": "C2591",
+    "label": "Fabrication de fûts et emballages métalliques similaires",
+    "slug": "c2591"
+  },
+  {
+    "code": "C2592",
+    "label": "Fabrication d'emballages métalliques légers",
+    "slug": "c2592"
+  },
+  {
+    "code": "C2593",
+    "label": "Fabrication d'articles en fils métalliques, de chaînes et de ressorts",
+    "slug": "c2593"
+  },
+  {
+    "code": "C2594",
+    "label": "Fabrication de vis et de boulons",
+    "slug": "c2594"
+  },
+  {
+    "code": "C2599",
+    "label": "Fabrication d'autres produits métalliques n.c.a.",
+    "slug": "c2599"
+  },
+  {
+    "code": "C2611",
+    "label": "Fabrication de composants électroniques",
+    "slug": "c2611"
+  },
+  {
+    "code": "C2612",
+    "label": "Fabrication de cartes électroniques assemblées",
+    "slug": "c2612"
+  },
+  {
+    "code": "C2620",
+    "label": "Fabrication d'ordinateurs et d'équipements périphériques",
+    "slug": "c2620"
+  },
+  {
+    "code": "C2630",
+    "label": "Fabrication d'équipements de communication",
+    "slug": "c2630"
+  },
+  {
+    "code": "C2640",
+    "label": "Fabrication de produits électroniques grand public",
+    "slug": "c2640"
+  },
+  {
+    "code": "C2651",
+    "label": "Fabrication d'instruments et d'appareils de mesure, d'essai et de navigation",
+    "slug": "c2651"
+  },
+  {
+    "code": "C2652",
+    "label": "Horlogerie",
+    "slug": "c2652"
+  },
+  {
+    "code": "C2660",
+    "label": "Fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeutiques",
+    "slug": "c2660"
+  },
+  {
+    "code": "C2670",
+    "label": "Fabrication de matériels optique et photographique",
+    "slug": "c2670"
+  },
+  {
+    "code": "C2680",
+    "label": "Fabrication de supports magnétiques et optiques",
+    "slug": "c2680"
+  },
+  {
+    "code": "C2711",
+    "label": "Fabrication de moteurs, génératrices et transformateurs électriques",
+    "slug": "c2711"
+  },
+  {
+    "code": "C2712",
+    "label": "Fabrication de matériel de distribution et de commande électrique",
+    "slug": "c2712"
+  },
+  {
+    "code": "C2720",
+    "label": "Fabrication de piles et d'accumulateurs électriques",
+    "slug": "c2720"
+  },
+  {
+    "code": "C2731",
+    "label": "Fabrication de câbles de fibres optiques",
+    "slug": "c2731"
+  },
+  {
+    "code": "C2732",
+    "label": "Fabrication d'autres fils et câbles électroniques ou électriques",
+    "slug": "c2732"
+  },
+  {
+    "code": "C2733",
+    "label": "Fabrication de matériel d'installation électrique",
+    "slug": "c2733"
+  },
+  {
+    "code": "C2740",
+    "label": "Fabrication d'appareils d'éclairage électrique",
+    "slug": "c2740"
+  },
+  {
+    "code": "C2751",
+    "label": "Fabrication d'appareils électroménagers",
+    "slug": "c2751"
+  },
+  {
+    "code": "C2752",
+    "label": "Fabrication d'appareils ménagers non électriques",
+    "slug": "c2752"
+  },
+  {
+    "code": "C2790",
+    "label": "Fabrication d'autres matériels électriques",
+    "slug": "c2790"
+  },
+  {
+    "code": "C2811",
+    "label": "Fabrication de moteurs et turbines, à l'exception des moteurs d’avions et de véhicules",
+    "slug": "c2811"
+  },
+  {
+    "code": "C2812",
+    "label": "Fabrication d'équipements hydrauliques et pneumatiques",
+    "slug": "c2812"
+  },
+  {
+    "code": "C2813",
+    "label": "Fabrication d'autres pompes et compresseurs",
+    "slug": "c2813"
+  },
+  {
+    "code": "C2814",
+    "label": "Fabrication d'autres articles de robinetterie",
+    "slug": "c2814"
+  },
+  {
+    "code": "C2815",
+    "label": "Fabrication d'engrenages et d'organes mécaniques de transmission",
+    "slug": "c2815"
+  },
+  {
+    "code": "C2821",
+    "label": "Fabrication de fours et brûleurs",
+    "slug": "c2821"
+  },
+  {
+    "code": "C2822",
+    "label": "Fabrication de matériel de levage et de manutention",
+    "slug": "c2822"
+  },
+  {
+    "code": "C2823",
+    "label": "Fabrication de machines et d'équipements de bureau (à l'exception des ordinateurs et équipements périphériques)",
+    "slug": "c2823"
+  },
+  {
+    "code": "C2824",
+    "label": "Fabrication d'outillage portatif à moteur incorporé",
+    "slug": "c2824"
+  },
+  {
+    "code": "C2825",
+    "label": "Fabrication d'équipements aérauliques et frigorifiques industriels",
+    "slug": "c2825"
+  },
+  {
+    "code": "C2829",
+    "label": "Fabrication de machines diverses d'usage général",
+    "slug": "c2829"
+  },
+  {
+    "code": "C2830",
+    "label": "Fabrication de machines agricoles et forestières",
+    "slug": "c2830"
+  },
+  {
+    "code": "C2841",
+    "label": "Fabrication de machines de formage des métaux",
+    "slug": "c2841"
+  },
+  {
+    "code": "C2849",
+    "label": "Fabrication d'autres machines-outils",
+    "slug": "c2849"
+  },
+  {
+    "code": "C2891",
+    "label": "Fabrication de machines pour la métallurgie",
+    "slug": "c2891"
+  },
+  {
+    "code": "C2892",
+    "label": "Fabrication de machines pour l'extraction ou la construction",
+    "slug": "c2892"
+  },
+  {
+    "code": "C2893",
+    "label": "Fabrication de machines pour l'industrie agro-alimentaire",
+    "slug": "c2893"
+  },
+  {
+    "code": "C2894",
+    "label": "Fabrication de machines pour les industries textiles",
+    "slug": "c2894"
+  },
+  {
+    "code": "C2895",
+    "label": "Fabrication de machines pour les industries du papier et du carton",
+    "slug": "c2895"
+  },
+  {
+    "code": "C2896",
+    "label": "Fabrication de machines pour le travail du caoutchouc ou des plastiques",
+    "slug": "c2896"
+  },
+  {
+    "code": "C2899",
+    "label": "Fabrication d'autres machines d'usage spécifique n.c.a.",
+    "slug": "c2899"
+  },
+  {
+    "code": "C2910",
+    "label": "Construction de véhicules automobiles",
+    "slug": "c2910"
+  },
+  {
+    "code": "C2920",
+    "label": "Fabrication de carrosseries et remorques",
+    "slug": "c2920"
+  },
+  {
+    "code": "C2931",
+    "label": "Fabrication d'équipements électriques et électroniques automobiles",
+    "slug": "c2931"
+  },
+  {
+    "code": "C2932",
+    "label": "Fabrication d'autres équipements automobiles",
+    "slug": "c2932"
+  },
+  {
+    "code": "C3011",
+    "label": "Construction de navires et de structures flottantes",
+    "slug": "c3011"
+  },
+  {
+    "code": "C3012",
+    "label": "Construction de bateaux de plaisance",
+    "slug": "c3012"
+  },
+  {
+    "code": "C3020",
+    "label": "Construction de locomotives et d'autre matériel ferroviaire roulant",
+    "slug": "c3020"
+  },
+  {
+    "code": "C3030",
+    "label": "Construction aéronautique et spatiale",
+    "slug": "c3030"
+  },
+  {
+    "code": "C3040",
+    "label": "Construction de véhicules militaires de combat",
+    "slug": "c3040"
+  },
+  {
+    "code": "C3091",
+    "label": "Fabrication de motocycles",
+    "slug": "c3091"
+  },
+  {
+    "code": "C3092",
+    "label": "Fabrication de bicyclettes et de véhicules pour invalides",
+    "slug": "c3092"
+  },
+  {
+    "code": "C3099",
+    "label": "Fabrication d’autres équipements de transport n.c.a.",
+    "slug": "c3099"
+  },
+  {
+    "code": "C3101",
+    "label": "Fabrication de meubles de bureau et de magasin",
+    "slug": "c3101"
+  },
+  {
+    "code": "C3102",
+    "label": "Fabrication de meubles de cuisine",
+    "slug": "c3102"
+  },
+  {
+    "code": "C3103",
+    "label": "Fabrication de matelas",
+    "slug": "c3103"
+  },
+  {
+    "code": "C3109",
+    "label": "Fabrication d'autres meubles",
+    "slug": "c3109"
+  },
+  {
+    "code": "C3211",
+    "label": "Frappe de monnaie",
+    "slug": "c3211"
+  },
+  {
+    "code": "C3212",
+    "label": "Fabrication d’articles de joaillerie et bijouterie",
+    "slug": "c3212"
+  },
+  {
+    "code": "C3213",
+    "label": "Fabrication d’articles de bijouterie fantaisie et articles similaires",
+    "slug": "c3213"
+  },
+  {
+    "code": "C3220",
+    "label": "Fabrication d'instruments de musique",
+    "slug": "c3220"
+  },
+  {
+    "code": "C3230",
+    "label": "Fabrication d'articles de sport",
+    "slug": "c3230"
+  },
+  {
+    "code": "C3240",
+    "label": "Fabrication de jeux et jouets",
+    "slug": "c3240"
+  },
+  {
+    "code": "C3250",
+    "label": "Fabrication d'instruments et de fournitures à usage médical et dentaire",
+    "slug": "c3250"
+  },
+  {
+    "code": "C3291",
+    "label": "Fabrication d’articles de brosserie",
+    "slug": "c3291"
+  },
+  {
+    "code": "C3299",
+    "label": "Autres activités manufacturières n.c.a.",
+    "slug": "c3299"
+  },
+  {
+    "code": "C3311",
+    "label": "Réparation d'ouvrages en métaux",
+    "slug": "c3311"
+  },
+  {
+    "code": "C3312",
+    "label": "Réparation de machines et équipements mécaniques",
+    "slug": "c3312"
+  },
+  {
+    "code": "C3313",
+    "label": "Réparation de matériels électroniques et optiques",
+    "slug": "c3313"
+  },
+  {
+    "code": "C3314",
+    "label": "Réparation d'équipements électriques",
+    "slug": "c3314"
+  },
+  {
+    "code": "C3315",
+    "label": "Réparation et maintenance navale",
+    "slug": "c3315"
+  },
+  {
+    "code": "C3316",
+    "label": "Réparation et maintenance d'aéronefs et d'engins spatiaux",
+    "slug": "c3316"
+  },
+  {
+    "code": "C3317",
+    "label": "Réparation et maintenance d'autres équipements de transport",
+    "slug": "c3317"
+  },
+  {
+    "code": "C3319",
+    "label": "Réparation d'autres équipements",
+    "slug": "c3319"
+  },
+  {
+    "code": "C3320",
+    "label": "Installation de machines et d'équipements industriels",
+    "slug": "c3320"
+  },
+  {
+    "code": "D3511",
+    "label": "Production d'électricité",
+    "slug": "d3511"
+  },
+  {
+    "code": "D3512",
+    "label": "Transport d'électricité",
+    "slug": "d3512"
+  },
+  {
+    "code": "D3513",
+    "label": "Distribution d'électricité",
+    "slug": "d3513"
+  },
+  {
+    "code": "D3514",
+    "label": "Commerce d'électricité",
+    "slug": "d3514"
+  },
+  {
+    "code": "D3521",
+    "label": "Production de combustibles gazeux",
+    "slug": "d3521"
+  },
+  {
+    "code": "D3522",
+    "label": "Distribution de combustibles gazeux par conduites",
+    "slug": "d3522"
+  },
+  {
+    "code": "D3523",
+    "label": "Commerce de combustibles gazeux par conduites",
+    "slug": "d3523"
+  },
+  {
+    "code": "D3530",
+    "label": "Production et distribution de vapeur et d'air conditionné",
+    "slug": "d3530"
+  },
+  {
+    "code": "E3600",
+    "label": "Captage, traitement et distribution d'eau",
+    "slug": "e3600"
+  },
+  {
+    "code": "E3700",
+    "label": "Collecte et traitement des eaux usées",
+    "slug": "e3700"
+  },
+  {
+    "code": "E3811",
+    "label": "Collecte des déchets non dangereux",
+    "slug": "e3811"
+  },
+  {
+    "code": "E3812",
+    "label": "Collecte des déchets dangereux",
+    "slug": "e3812"
+  },
+  {
+    "code": "E3821",
+    "label": "Traitement et élimination des déchets non dangereux",
+    "slug": "e3821"
+  },
+  {
+    "code": "E3822",
+    "label": "Traitement et élimination des déchets dangereux",
+    "slug": "e3822"
+  },
+  {
+    "code": "E3831",
+    "label": "Démantèlement d'épaves",
+    "slug": "e3831"
+  },
+  {
+    "code": "E3832",
+    "label": "Récupération de déchets triés",
+    "slug": "e3832"
+  },
+  {
+    "code": "E3900",
+    "label": "Dépollution et autres services de gestion des déchets",
+    "slug": "e3900"
+  },
+  {
+    "code": "F4110",
+    "label": "Promotion immobilière",
+    "slug": "f4110"
+  },
+  {
+    "code": "F4120",
+    "label": "Construction de bâtiments résidentiels et non résidentiels",
+    "slug": "f4120"
+  },
+  {
+    "code": "F4211",
+    "label": "Construction de routes et autoroutes",
+    "slug": "f4211"
+  },
+  {
+    "code": "F4212",
+    "label": "Construction de voies ferrées de surface et souterraines",
+    "slug": "f4212"
+  },
+  {
+    "code": "F4213",
+    "label": "Construction de ponts et tunnels",
+    "slug": "f4213"
+  },
+  {
+    "code": "F4221",
+    "label": "Construction de réseaux pour fluides",
+    "slug": "f4221"
+  },
+  {
+    "code": "F4222",
+    "label": "Construction de réseaux électriques et de télécommunications",
+    "slug": "f4222"
+  },
+  {
+    "code": "F4291",
+    "label": "Construction d'ouvrages maritimes et fluviaux",
+    "slug": "f4291"
+  },
+  {
+    "code": "F4299",
+    "label": "Construction d'autres ouvrages de génie civil n.c.a.",
+    "slug": "f4299"
+  },
+  {
+    "code": "F4311",
+    "label": "Travaux de démolition",
+    "slug": "f4311"
+  },
+  {
+    "code": "F4312",
+    "label": "Travaux de préparation des sites",
+    "slug": "f4312"
+  },
+  {
+    "code": "F4313",
+    "label": "Forages et sondages",
+    "slug": "f4313"
+  },
+  {
+    "code": "F4321",
+    "label": "Installation électrique",
+    "slug": "f4321"
+  },
+  {
+    "code": "F4322",
+    "label": "Travaux de plomberie et installation de chauffage et de conditionnement d'air",
+    "slug": "f4322"
+  },
+  {
+    "code": "F4329",
+    "label": "Autres travaux d'installation",
+    "slug": "f4329"
+  },
+  {
+    "code": "F4331",
+    "label": "Travaux de plâtrerie",
+    "slug": "f4331"
+  },
+  {
+    "code": "F4332",
+    "label": "Travaux de menuiserie",
+    "slug": "f4332"
+  },
+  {
+    "code": "F4333",
+    "label": "Travaux de revêtement des sols et des murs",
+    "slug": "f4333"
+  },
+  {
+    "code": "F4334",
+    "label": "Travaux de peinture et vitrerie",
+    "slug": "f4334"
+  },
+  {
+    "code": "F4339",
+    "label": "Autres travaux de finition",
+    "slug": "f4339"
+  },
+  {
+    "code": "F4391",
+    "label": "Travaux de couverture",
+    "slug": "f4391"
+  },
+  {
+    "code": "F4399",
+    "label": "Autres travaux de construction spécialisés n.c.a.",
+    "slug": "f4399"
+  },
+  {
+    "code": "G4511",
+    "label": "Commerce de voitures et de véhicules automobiles légers",
+    "slug": "g4511"
+  },
+  {
+    "code": "G4519",
+    "label": "Commerce d'autres véhicules automobiles",
+    "slug": "g4519"
+  },
+  {
+    "code": "G4520",
+    "label": "Entretien et réparation de véhicules automobiles",
+    "slug": "g4520"
+  },
+  {
+    "code": "G4531",
+    "label": "Commerce de gros d'équipements automobiles",
+    "slug": "g4531"
+  },
+  {
+    "code": "G4532",
+    "label": "Commerce de détail d'équipements automobiles",
+    "slug": "g4532"
+  },
+  {
+    "code": "G4540",
+    "label": "Commerce et réparation de motocycles",
+    "slug": "g4540"
+  },
+  {
+    "code": "G4611",
+    "label": "Intermédiaires du commerce en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",
+    "slug": "g4611"
+  },
+  {
+    "code": "G4612",
+    "label": "Intermédiaires du commerce en combustibles, métaux, minéraux et produits chimiques",
+    "slug": "g4612"
+  },
+  {
+    "code": "G4613",
+    "label": "Intermédiaires du commerce en bois et matériaux de construction",
+    "slug": "g4613"
+  },
+  {
+    "code": "G4614",
+    "label": "Intermédiaires du commerce en machines, équipements industriels, navires et avions",
+    "slug": "g4614"
+  },
+  {
+    "code": "G4615",
+    "label": "Intermédiaires du commerce en meubles, articles de ménage et quincaillerie",
+    "slug": "g4615"
+  },
+  {
+    "code": "G4616",
+    "label": "Intermédiaires du commerce en textiles, habillement, fourrures, chaussures et articles en cuir",
+    "slug": "g4616"
+  },
+  {
+    "code": "G4617",
+    "label": "Intermédiaires du commerce en denrées, boissons et tabac",
+    "slug": "g4617"
+  },
+  {
+    "code": "G4618",
+    "label": "Intermédiaires spécialisés dans le commerce d'autres produits spécifiques",
+    "slug": "g4618"
+  },
+  {
+    "code": "G4619",
+    "label": "Intermédiaires du commerce en produits divers",
+    "slug": "g4619"
+  },
+  {
+    "code": "G4621",
+    "label": "Commerce de gros de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",
+    "slug": "g4621"
+  },
+  {
+    "code": "G4622",
+    "label": "Commerce de gros de fleurs et plantes",
+    "slug": "g4622"
+  },
+  {
+    "code": "G4623",
+    "label": "Commerce de gros d'animaux vivants",
+    "slug": "g4623"
+  },
+  {
+    "code": "G4624",
+    "label": "Commerce de gros de cuirs et peaux",
+    "slug": "g4624"
+  },
+  {
+    "code": "G4631",
+    "label": "Commerce de gros de fruits et légumes",
+    "slug": "g4631"
+  },
+  {
+    "code": "G4632",
+    "label": "Commerce de gros de viandes et de produits à base de viande",
+    "slug": "g4632"
+  },
+  {
+    "code": "G4633",
+    "label": "Commerce de gros de produits laitiers, œufs, huiles et matières grasses comestibles",
+    "slug": "g4633"
+  },
+  {
+    "code": "G4634",
+    "label": "Commerce de gros de boissons",
+    "slug": "g4634"
+  },
+  {
+    "code": "G4635",
+    "label": "Commerce de gros de produits à base de tabac",
+    "slug": "g4635"
+  },
+  {
+    "code": "G4636",
+    "label": "Commerce de gros de sucre, chocolat et confiserie",
+    "slug": "g4636"
+  },
+  {
+    "code": "G4637",
+    "label": "Commerce de gros de café, thé, cacao et épices",
+    "slug": "g4637"
+  },
+  {
+    "code": "G4638",
+    "label": "Commerce de gros d'autres produits alimentaires, y compris poissons, crustacés et mollusques",
+    "slug": "g4638"
+  },
+  {
+    "code": "G4639",
+    "label": "Commerce de gros non spécialisé de denrées, boissons et tabac",
+    "slug": "g4639"
+  },
+  {
+    "code": "G4641",
+    "label": "Commerce de gros de textiles",
+    "slug": "g4641"
+  },
+  {
+    "code": "G4642",
+    "label": "Commerce de gros d'habillement et de chaussures",
+    "slug": "g4642"
+  },
+  {
+    "code": "G4643",
+    "label": "Commerce de gros d'appareils électroménagers",
+    "slug": "g4643"
+  },
+  {
+    "code": "G4644",
+    "label": "Commerce de gros de vaisselle, verrerie et produits d'entretien",
+    "slug": "g4644"
+  },
+  {
+    "code": "G4645",
+    "label": "Commerce de gros de parfumerie et de produits de beauté",
+    "slug": "g4645"
+  },
+  {
+    "code": "G4646",
+    "label": "Commerce de gros de produits pharmaceutiques",
+    "slug": "g4646"
+  },
+  {
+    "code": "G4647",
+    "label": "Commerce de gros de meubles, de tapis et d'appareils d'éclairage",
+    "slug": "g4647"
+  },
+  {
+    "code": "G4648",
+    "label": "Commerce de gros d'articles d'horlogerie et de bijouterie",
+    "slug": "g4648"
+  },
+  {
+    "code": "G4649",
+    "label": "Commerce de gros d'autres biens domestiques",
+    "slug": "g4649"
+  },
+  {
+    "code": "G4651",
+    "label": "Commerce de gros d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+    "slug": "g4651"
+  },
+  {
+    "code": "G4652",
+    "label": "Commerce de gros de composants et d'équipements électroniques et de télécommunication",
+    "slug": "g4652"
+  },
+  {
+    "code": "G4661",
+    "label": "Commerce de gros de matériel agricole",
+    "slug": "g4661"
+  },
+  {
+    "code": "G4662",
+    "label": "Commerce de gros de machines-outils",
+    "slug": "g4662"
+  },
+  {
+    "code": "G4663",
+    "label": "Commerce de gros de machines pour l'extraction, la construction et le génie civil",
+    "slug": "g4663"
+  },
+  {
+    "code": "G4664",
+    "label": "Commerce de gros de machines pour l'industrie textile et l'habillement",
+    "slug": "g4664"
+  },
+  {
+    "code": "G4665",
+    "label": "Commerce de gros de mobilier de bureau",
+    "slug": "g4665"
+  },
+  {
+    "code": "G4666",
+    "label": "Commerce de gros d'autres machines et équipements de bureau",
+    "slug": "g4666"
+  },
+  {
+    "code": "G4669",
+    "label": "Commerce de gros d'autres machines et équipements",
+    "slug": "g4669"
+  },
+  {
+    "code": "G4671",
+    "label": "Commerce de gros de combustibles et de produits annexes",
+    "slug": "g4671"
+  },
+  {
+    "code": "G4672",
+    "label": "Commerce de gros de minerais et métaux",
+    "slug": "g4672"
+  },
+  {
+    "code": "G4673",
+    "label": "Commerce de gros de bois, de matériaux de construction et d'appareils sanitaires",
+    "slug": "g4673"
+  },
+  {
+    "code": "G4674",
+    "label": "Commerce de gros de quincaillerie et fournitures pour plomberie et chauffage",
+    "slug": "g4674"
+  },
+  {
+    "code": "G4675",
+    "label": "Commerce de gros de produits chimiques",
+    "slug": "g4675"
+  },
+  {
+    "code": "G4676",
+    "label": "Commerce de gros d'autres produits intermédiaires",
+    "slug": "g4676"
+  },
+  {
+    "code": "G4677",
+    "label": "Commerce de gros de déchets et débris",
+    "slug": "g4677"
+  },
+  {
+    "code": "G4690",
+    "label": "Commerce de gros non spécialisé",
+    "slug": "g4690"
+  },
+  {
+    "code": "G4711",
+    "label": "Commerce de détail en magasin non spécialisé à prédominance alimentaire",
+    "slug": "g4711"
+  },
+  {
+    "code": "G4719",
+    "label": "Autre commerce de détail en magasin non spécialisé",
+    "slug": "g4719"
+  },
+  {
+    "code": "G4721",
+    "label": "Commerce de détail de fruits et légumes en magasin spécialisé",
+    "slug": "g4721"
+  },
+  {
+    "code": "G4722",
+    "label": "Commerce de détail de viandes et de produits à base de viande en magasin spécialisé",
+    "slug": "g4722"
+  },
+  {
+    "code": "G4723",
+    "label": "Commerce de détail de poissons, crustacés et mollusques en magasin spécialisé",
+    "slug": "g4723"
+  },
+  {
+    "code": "G4724",
+    "label": "Commerce de détail de pain, pâtisserie et confiserie en magasin spécialisé",
+    "slug": "g4724"
+  },
+  {
+    "code": "G4725",
+    "label": "Commerce de détail de boissons en magasin spécialisé",
+    "slug": "g4725"
+  },
+  {
+    "code": "G4726",
+    "label": "Commerce de détail de produits à base de tabac en magasin spécialisé",
+    "slug": "g4726"
+  },
+  {
+    "code": "G4729",
+    "label": "Autres commerces de détail alimentaires en magasin spécialisé",
+    "slug": "g4729"
+  },
+  {
+    "code": "G4730",
+    "label": "Commerce de détail de carburants en magasin spécialisé",
+    "slug": "g4730"
+  },
+  {
+    "code": "G4741",
+    "label": "Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",
+    "slug": "g4741"
+  },
+  {
+    "code": "G4742",
+    "label": "Commerce de détail de matériels de télécommunication en magasin spécialisé",
+    "slug": "g4742"
+  },
+  {
+    "code": "G4743",
+    "label": "Commerce de détail de matériels audio/vidéo en magasin spécialisé",
+    "slug": "g4743"
+  },
+  {
+    "code": "G4751",
+    "label": "Commerce de détail de textiles en magasin spécialisé",
+    "slug": "g4751"
+  },
+  {
+    "code": "G4752",
+    "label": "Commerce de détail de quincaillerie, peintures et verres en magasin spécialisé",
+    "slug": "g4752"
+  },
+  {
+    "code": "G4753",
+    "label": "Commerce de détail de tapis, moquettes et revêtements de murs et de sols en magasin spécialisé",
+    "slug": "g4753"
+  },
+  {
+    "code": "G4754",
+    "label": "Commerce de détail d'appareils électroménagers en magasin spécialisé",
+    "slug": "g4754"
+  },
+  {
+    "code": "G4759",
+    "label": "Commerce de détail de meubles, appareils d'éclairage et autres articles de ménage en magasin spécialisé",
+    "slug": "g4759"
+  },
+  {
+    "code": "G4761",
+    "label": "Commerce de détail de livres en magasin spécialisé",
+    "slug": "g4761"
+  },
+  {
+    "code": "G4762",
+    "label": "Commerce de détail de journaux et papeterie en magasin spécialisé",
+    "slug": "g4762"
+  },
+  {
+    "code": "G4763",
+    "label": "Commerce de détail d'enregistrements musicaux et vidéo en magasin spécialisé",
+    "slug": "g4763"
+  },
+  {
+    "code": "G4764",
+    "label": "Commerce de détail d'articles de sport en magasin spécialisé",
+    "slug": "g4764"
+  },
+  {
+    "code": "G4765",
+    "label": "Commerce de détail de jeux et jouets en magasin spécialisé",
+    "slug": "g4765"
+  },
+  {
+    "code": "G4771",
+    "label": "Commerce de détail d'habillement en magasin spécialisé",
+    "slug": "g4771"
+  },
+  {
+    "code": "G4772",
+    "label": "Commerce de détail de chaussures et d'articles en cuir en magasin spécialisé",
+    "slug": "g4772"
+  },
+  {
+    "code": "G4773",
+    "label": "Commerce de détail de produits pharmaceutiques en magasin spécialisé",
+    "slug": "g4773"
+  },
+  {
+    "code": "G4774",
+    "label": "Commerce de détail d'articles médicaux et orthopédiques en magasin spécialisé",
+    "slug": "g4774"
+  },
+  {
+    "code": "G4775",
+    "label": "Commerce de détail de parfumerie et de produits de beauté en magasin spécialisé",
+    "slug": "g4775"
+  },
+  {
+    "code": "G4776",
+    "label": "Commerce de détail de fleurs, plantes, graines, engrais, animaux de compagnie et aliments pour ces animaux en magasin spécialisé",
+    "slug": "g4776"
+  },
+  {
+    "code": "G4777",
+    "label": "Commerce de détail d'articles d'horlogerie et de bijouterie en magasin spécialisé",
+    "slug": "g4777"
+  },
+  {
+    "code": "G4778",
+    "label": "Autre commerce de détail de biens neufs en magasin spécialisé",
+    "slug": "g4778"
+  },
+  {
+    "code": "G4779",
+    "label": "Commerce de détail de biens d'occasion en magasin",
+    "slug": "g4779"
+  },
+  {
+    "code": "G4781",
+    "label": "Commerce de détail alimentaire sur éventaires et marchés",
+    "slug": "g4781"
+  },
+  {
+    "code": "G4782",
+    "label": "Commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés",
+    "slug": "g4782"
+  },
+  {
+    "code": "G4789",
+    "label": "Autres commerces de détail sur éventaires et marchés",
+    "slug": "g4789"
+  },
+  {
+    "code": "G4791",
+    "label": "Vente à distance",
+    "slug": "g4791"
+  },
+  {
+    "code": "G4799",
+    "label": "Autres commerces de détail hors magasin, éventaires ou marchés",
+    "slug": "g4799"
+  },
+  {
+    "code": "H4910",
+    "label": "Transport ferroviaire interurbain de voyageurs",
+    "slug": "h4910"
+  },
+  {
+    "code": "H4920",
+    "label": "Transports ferroviaires de fret",
+    "slug": "h4920"
+  },
+  {
+    "code": "H4931",
+    "label": "Transports urbains et suburbains de voyageurs",
+    "slug": "h4931"
+  },
+  {
+    "code": "H4932",
+    "label": "Transports de voyageurs par taxis",
+    "slug": "h4932"
+  },
+  {
+    "code": "H4939",
+    "label": "Autres transports terrestres de voyageurs n.c.a.",
+    "slug": "h4939"
+  },
+  {
+    "code": "H4941",
+    "label": "Transports routiers de fret",
+    "slug": "h4941"
+  },
+  {
+    "code": "H4942",
+    "label": "Services de déménagement",
+    "slug": "h4942"
+  },
+  {
+    "code": "H4950",
+    "label": "Transports par conduites",
+    "slug": "h4950"
+  },
+  {
+    "code": "H5010",
+    "label": "Transports maritimes et côtiers de passagers",
+    "slug": "h5010"
+  },
+  {
+    "code": "H5020",
+    "label": "Transports maritimes et côtiers de fret",
+    "slug": "h5020"
+  },
+  {
+    "code": "H5030",
+    "label": "Transports fluviaux de passagers",
+    "slug": "h5030"
+  },
+  {
+    "code": "H5040",
+    "label": "Transports fluviaux de fret",
+    "slug": "h5040"
+  },
+  {
+    "code": "H5110",
+    "label": "Transports aériens de passagers",
+    "slug": "h5110"
+  },
+  {
+    "code": "H5121",
+    "label": "Transports aériens de fret",
+    "slug": "h5121"
+  },
+  {
+    "code": "H5122",
+    "label": "Transports spatiaux",
+    "slug": "h5122"
+  },
+  {
+    "code": "H5210",
+    "label": "Entreposage et stockage",
+    "slug": "h5210"
+  },
+  {
+    "code": "H5221",
+    "label": "Services auxiliaires des transports terrestres",
+    "slug": "h5221"
+  },
+  {
+    "code": "H5222",
+    "label": "Services auxiliaires des transports par eau",
+    "slug": "h5222"
+  },
+  {
+    "code": "H5223",
+    "label": "Services auxiliaires des transports aériens",
+    "slug": "h5223"
+  },
+  {
+    "code": "H5224",
+    "label": "Manutention",
+    "slug": "h5224"
+  },
+  {
+    "code": "H5229",
+    "label": "Autres services auxiliaires des transports",
+    "slug": "h5229"
+  },
+  {
+    "code": "H5310",
+    "label": "Activités de poste dans le cadre d'une obligation de service universel",
+    "slug": "h5310"
+  },
+  {
+    "code": "H5320",
+    "label": "Autres activités de poste et de courrier",
+    "slug": "h5320"
+  },
+  {
+    "code": "I5510",
+    "label": "Hôtels et hébergement similaire",
+    "slug": "i5510"
+  },
+  {
+    "code": "I5520",
+    "label": "Hébergement touristique et autre hébergement de courte durée",
+    "slug": "i5520"
+  },
+  {
+    "code": "I5530",
+    "label": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+    "slug": "i5530"
+  },
+  {
+    "code": "I5590",
+    "label": "Autres hébergements",
+    "slug": "i5590"
+  },
+  {
+    "code": "I5610",
+    "label": "Restaurants et services de restauration mobile",
+    "slug": "i5610"
+  },
+  {
+    "code": "I5621",
+    "label": "Services des traiteurs",
+    "slug": "i5621"
+  },
+  {
+    "code": "I5629",
+    "label": "Autres services de restauration",
+    "slug": "i5629"
+  },
+  {
+    "code": "I5630",
+    "label": "Débits de boissons",
+    "slug": "i5630"
+  },
+  {
+    "code": "J5811",
+    "label": "Édition de livres",
+    "slug": "j5811"
+  },
+  {
+    "code": "J5812",
+    "label": "Édition de répertoires et de fichiers d'adresses",
+    "slug": "j5812"
+  },
+  {
+    "code": "J5813",
+    "label": "Édition de journaux",
+    "slug": "j5813"
+  },
+  {
+    "code": "J5814",
+    "label": "Édition de revues et périodiques",
+    "slug": "j5814"
+  },
+  {
+    "code": "J5819",
+    "label": "Autres activités d'édition",
+    "slug": "j5819"
+  },
+  {
+    "code": "J5821",
+    "label": "Édition de jeux électroniques",
+    "slug": "j5821"
+  },
+  {
+    "code": "J5829",
+    "label": "Édition d'autres logiciels",
+    "slug": "j5829"
+  },
+  {
+    "code": "J5911",
+    "label": "Production de films cinématographiques, de vidéo et de programmes de télévision",
+    "slug": "j5911"
+  },
+  {
+    "code": "J5912",
+    "label": "Post-production de films cinématographiques, de vidéo et de programmes de télévision",
+    "slug": "j5912"
+  },
+  {
+    "code": "J5913",
+    "label": "Distribution de films cinématographiques, de vidéo et de programmes de télévision",
+    "slug": "j5913"
+  },
+  {
+    "code": "J5914",
+    "label": "Projection de films cinématographiques",
+    "slug": "j5914"
+  },
+  {
+    "code": "J5920",
+    "label": "Enregistrement sonore et édition musicale",
+    "slug": "j5920"
+  },
+  {
+    "code": "J6010",
+    "label": "Édition et diffusion de programmes radio",
+    "slug": "j6010"
+  },
+  {
+    "code": "J6020",
+    "label": "Programmation de télévision et télédiffusion",
+    "slug": "j6020"
+  },
+  {
+    "code": "J6110",
+    "label": "Télécommunications filaires",
+    "slug": "j6110"
+  },
+  {
+    "code": "J6120",
+    "label": "Télécommunications sans fil",
+    "slug": "j6120"
+  },
+  {
+    "code": "J6130",
+    "label": "Télécommunications par satellite",
+    "slug": "j6130"
+  },
+  {
+    "code": "J6190",
+    "label": "Autres activités de télécommunication",
+    "slug": "j6190"
+  },
+  {
+    "code": "J6201",
+    "label": "Programmation informatique",
+    "slug": "j6201"
+  },
+  {
+    "code": "J6202",
+    "label": "Conseil informatique",
+    "slug": "j6202"
+  },
+  {
+    "code": "J6203",
+    "label": "Gestion d'installations informatiques",
+    "slug": "j6203"
+  },
+  {
+    "code": "J6209",
+    "label": "Autres activités informatiques",
+    "slug": "j6209"
+  },
+  {
+    "code": "J6311",
+    "label": "Traitement de données, hébergement et activités connexes",
+    "slug": "j6311"
+  },
+  {
+    "code": "J6312",
+    "label": "Portails Internet",
+    "slug": "j6312"
+  },
+  {
+    "code": "J6391",
+    "label": "Activités des agences de presse",
+    "slug": "j6391"
+  },
+  {
+    "code": "J6399",
+    "label": "Autres services d'information n.c.a.",
+    "slug": "j6399"
+  },
+  {
+    "code": "K6411",
+    "label": "Activités de banque centrale",
+    "slug": "k6411"
+  },
+  {
+    "code": "K6419",
+    "label": "Autres intermédiations monétaires",
+    "slug": "k6419"
+  },
+  {
+    "code": "K6420",
+    "label": "Activités des sociétés holding",
+    "slug": "k6420"
+  },
+  {
+    "code": "K6430",
+    "label": "Fonds de placement et entités financières similaires",
+    "slug": "k6430"
+  },
+  {
+    "code": "K6491",
+    "label": "Crédit-bail",
+    "slug": "k6491"
+  },
+  {
+    "code": "K6492",
+    "label": "Autre distribution de crédit",
+    "slug": "k6492"
+  },
+  {
+    "code": "K6499",
+    "label": "Autres activités des services financiers, hors assurance et caisses de retraite, n.c.a.",
+    "slug": "k6499"
+  },
+  {
+    "code": "K6511",
+    "label": "Assurance vie",
+    "slug": "k6511"
+  },
+  {
+    "code": "K6512",
+    "label": "Autres assurances",
+    "slug": "k6512"
+  },
+  {
+    "code": "K6520",
+    "label": "Réassurance",
+    "slug": "k6520"
+  },
+  {
+    "code": "K6530",
+    "label": "Caisses de retraite",
+    "slug": "k6530"
+  },
+  {
+    "code": "K6611",
+    "label": "Administration de marchés financiers",
+    "slug": "k6611"
+  },
+  {
+    "code": "K6612",
+    "label": "Courtage de valeurs mobilières et de marchandises",
+    "slug": "k6612"
+  },
+  {
+    "code": "K6619",
+    "label": "Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite",
+    "slug": "k6619"
+  },
+  {
+    "code": "K6621",
+    "label": "Évaluation des risques et dommages",
+    "slug": "k6621"
+  },
+  {
+    "code": "K6622",
+    "label": "Activités des agents et courtiers d'assurances",
+    "slug": "k6622"
+  },
+  {
+    "code": "K6629",
+    "label": "Autres activités auxiliaires d'assurance et de caisses de retraite",
+    "slug": "k6629"
+  },
+  {
+    "code": "K6630",
+    "label": "Gestion de fonds",
+    "slug": "k6630"
+  },
+  {
+    "code": "L6810",
+    "label": "Activités des marchands de biens immobiliers",
+    "slug": "l6810"
+  },
+  {
+    "code": "L6820",
+    "label": "Location et exploitation de biens immobiliers propres ou loués",
+    "slug": "l6820"
+  },
+  {
+    "code": "L6831",
+    "label": "Agences immobilières",
+    "slug": "l6831"
+  },
+  {
+    "code": "L6832",
+    "label": "Administration de biens immobiliers",
+    "slug": "l6832"
+  },
+  {
+    "code": "M6910",
+    "label": "Activités juridiques",
+    "slug": "m6910"
+  },
+  {
+    "code": "M6920",
+    "label": "Activités comptables",
+    "slug": "m6920"
+  },
+  {
+    "code": "M7010",
+    "label": "Activités des sièges sociaux",
+    "slug": "m7010"
+  },
+  {
+    "code": "M7021",
+    "label": "Conseil en relations publiques et communication",
+    "slug": "m7021"
+  },
+  {
+    "code": "M7022",
+    "label": "Conseil pour les affaires et autres conseils de gestion",
+    "slug": "m7022"
+  },
+  {
+    "code": "M7111",
+    "label": "Activités d'architecture",
+    "slug": "m7111"
+  },
+  {
+    "code": "M7112",
+    "label": "Activités d'ingénierie",
+    "slug": "m7112"
+  },
+  {
+    "code": "M7120",
+    "label": "Activités de contrôle et analyses techniques",
+    "slug": "m7120"
+  },
+  {
+    "code": "M7211",
+    "label": "Recherche-développement en biotechnologie",
+    "slug": "m7211"
+  },
+  {
+    "code": "M7219",
+    "label": "Recherche-développement en autres sciences physiques et naturelles",
+    "slug": "m7219"
+  },
+  {
+    "code": "M7220",
+    "label": "Recherche-développement en sciences humaines et sociales",
+    "slug": "m7220"
+  },
+  {
+    "code": "M7311",
+    "label": "Activités des agences de publicité",
+    "slug": "m7311"
+  },
+  {
+    "code": "M7312",
+    "label": "Régie publicitaire de médias",
+    "slug": "m7312"
+  },
+  {
+    "code": "M7320",
+    "label": "Études de marché et sondages",
+    "slug": "m7320"
+  },
+  {
+    "code": "M7410",
+    "label": "Activités spécialisées de design",
+    "slug": "m7410"
+  },
+  {
+    "code": "M7420",
+    "label": "Activités photographiques",
+    "slug": "m7420"
+  },
+  {
+    "code": "M7430",
+    "label": "Traduction et interprétation",
+    "slug": "m7430"
+  },
+  {
+    "code": "M7490",
+    "label": "Autres activités spécialisées, scientifiques et techniques n.c.a.",
+    "slug": "m7490"
+  },
+  {
+    "code": "M7500",
+    "label": "Activités vétérinaires",
+    "slug": "m7500"
+  },
+  {
+    "code": "N7711",
+    "label": "Location et location-bail de voitures et de véhicules automobiles légers",
+    "slug": "n7711"
+  },
+  {
+    "code": "N7712",
+    "label": "Location et location-bail de camions",
+    "slug": "n7712"
+  },
+  {
+    "code": "N7721",
+    "label": "Location et location-bail d'articles de loisirs et de sport",
+    "slug": "n7721"
+  },
+  {
+    "code": "N7722",
+    "label": "Location de vidéocassettes et disques vidéo",
+    "slug": "n7722"
+  },
+  {
+    "code": "N7729",
+    "label": "Location et location-bail d'autres biens personnels et domestiques",
+    "slug": "n7729"
+  },
+  {
+    "code": "N7731",
+    "label": "Location et location-bail de machines et équipements agricoles",
+    "slug": "n7731"
+  },
+  {
+    "code": "N7732",
+    "label": "Location et location-bail de machines et équipements pour la construction",
+    "slug": "n7732"
+  },
+  {
+    "code": "N7733",
+    "label": "Location et location-bail de machines de bureau et de matériel informatique",
+    "slug": "n7733"
+  },
+  {
+    "code": "N7734",
+    "label": "Location et location-bail de matériels de transport par eau",
+    "slug": "n7734"
+  },
+  {
+    "code": "N7735",
+    "label": "Location et location-bail de matériels de transport aérien",
+    "slug": "n7735"
+  },
+  {
+    "code": "N7739",
+    "label": "Location et location-bail d'autres machines, équipements et biens matériels n.c.a.",
+    "slug": "n7739"
+  },
+  {
+    "code": "N7740",
+    "label": "Location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",
+    "slug": "n7740"
+  },
+  {
+    "code": "N7810",
+    "label": "Activités des agences de placement de main-d'œuvre",
+    "slug": "n7810"
+  },
+  {
+    "code": "N7820",
+    "label": "Activités des agences de travail temporaire",
+    "slug": "n7820"
+  },
+  {
+    "code": "N7830",
+    "label": "Autre mise à disposition de ressources humaines",
+    "slug": "n7830"
+  },
+  {
+    "code": "N7911",
+    "label": "Activités des agences de voyage",
+    "slug": "n7911"
+  },
+  {
+    "code": "N7912",
+    "label": "Activités des voyagistes",
+    "slug": "n7912"
+  },
+  {
+    "code": "N7990",
+    "label": "Autres services de réservation et activités connexes",
+    "slug": "n7990"
+  },
+  {
+    "code": "N8010",
+    "label": "Activités de sécurité privée",
+    "slug": "n8010"
+  },
+  {
+    "code": "N8020",
+    "label": "Activités liées aux systèmes de sécurité",
+    "slug": "n8020"
+  },
+  {
+    "code": "N8030",
+    "label": "Activités d'enquête",
+    "slug": "n8030"
+  },
+  {
+    "code": "N8110",
+    "label": "Activités combinées de soutien lié aux bâtiments",
+    "slug": "n8110"
+  },
+  {
+    "code": "N8121",
+    "label": "Nettoyage courant des bâtiments",
+    "slug": "n8121"
+  },
+  {
+    "code": "N8122",
+    "label": "Autres activités de nettoyage des bâtiments et nettoyage industriel",
+    "slug": "n8122"
+  },
+  {
+    "code": "N8129",
+    "label": "Autres activités de nettoyage",
+    "slug": "n8129"
+  },
+  {
+    "code": "N8130",
+    "label": "Services d'aménagement paysager",
+    "slug": "n8130"
+  },
+  {
+    "code": "N8211",
+    "label": "Services administratifs combinés de bureau",
+    "slug": "n8211"
+  },
+  {
+    "code": "N8219",
+    "label": "Photocopie, préparation de documents et autres activités spécialisées de soutien de bureau",
+    "slug": "n8219"
+  },
+  {
+    "code": "N8220",
+    "label": "Activités de centres d'appels",
+    "slug": "n8220"
+  },
+  {
+    "code": "N8230",
+    "label": "Organisation de salons professionnels et congrès",
+    "slug": "n8230"
+  },
+  {
+    "code": "N8291",
+    "label": "Activités des agences de recouvrement de factures et des sociétés d'information financière sur la clientèle",
+    "slug": "n8291"
+  },
+  {
+    "code": "N8292",
+    "label": "Activités de conditionnement",
+    "slug": "n8292"
+  },
+  {
+    "code": "N8299",
+    "label": "Autres activités de soutien aux entreprises n.c.a.",
+    "slug": "n8299"
+  },
+  {
+    "code": "O8411",
+    "label": "Administration publique générale",
+    "slug": "o8411"
+  },
+  {
+    "code": "O8412",
+    "label": "Administration publique (tutelle) de la santé, de la formation, de la culture et des services sociaux, autre que sécurité sociale",
+    "slug": "o8412"
+  },
+  {
+    "code": "O8413",
+    "label": "Administration publique (tutelle) des activités économiques",
+    "slug": "o8413"
+  },
+  {
+    "code": "O8421",
+    "label": "Affaires étrangères",
+    "slug": "o8421"
+  },
+  {
+    "code": "O8422",
+    "label": "Défense",
+    "slug": "o8422"
+  },
+  {
+    "code": "O8423",
+    "label": "Justice",
+    "slug": "o8423"
+  },
+  {
+    "code": "O8424",
+    "label": "Activités d’ordre public et de sécurité",
+    "slug": "o8424"
+  },
+  {
+    "code": "O8425",
+    "label": "Services du feu et de secours",
+    "slug": "o8425"
+  },
+  {
+    "code": "O8430",
+    "label": "Sécurité sociale obligatoire",
+    "slug": "o8430"
+  },
+  {
+    "code": "P8510",
+    "label": "Enseignement pré-primaire",
+    "slug": "p8510"
+  },
+  {
+    "code": "P8520",
+    "label": "Enseignement primaire",
+    "slug": "p8520"
+  },
+  {
+    "code": "P8531",
+    "label": "Enseignement secondaire général",
+    "slug": "p8531"
+  },
+  {
+    "code": "P8532",
+    "label": "Enseignement secondaire technique ou professionnel",
+    "slug": "p8532"
+  },
+  {
+    "code": "P8541",
+    "label": "Enseignement post-secondaire non supérieur",
+    "slug": "p8541"
+  },
+  {
+    "code": "P8542",
+    "label": "Enseignement supérieur",
+    "slug": "p8542"
+  },
+  {
+    "code": "P8551",
+    "label": "Enseignement de disciplines sportives et d'activités de loisirs",
+    "slug": "p8551"
+  },
+  {
+    "code": "P8552",
+    "label": "Enseignement culturel",
+    "slug": "p8552"
+  },
+  {
+    "code": "P8553",
+    "label": "Enseignement de la conduite",
+    "slug": "p8553"
+  },
+  {
+    "code": "P8559",
+    "label": "Enseignements divers",
+    "slug": "p8559"
+  },
+  {
+    "code": "P8560",
+    "label": "Activités de soutien à l'enseignement",
+    "slug": "p8560"
+  },
+  {
+    "code": "Q8610",
+    "label": "Activités hospitalières",
+    "slug": "q8610"
+  },
+  {
+    "code": "Q8621",
+    "label": "Activité des médecins généralistes",
+    "slug": "q8621"
+  },
+  {
+    "code": "Q8622",
+    "label": "Activité des médecins spécialistes",
+    "slug": "q8622"
+  },
+  {
+    "code": "Q8623",
+    "label": "Pratique dentaire",
+    "slug": "q8623"
+  },
+  {
+    "code": "Q8690",
+    "label": "Autres activités pour la santé humaine",
+    "slug": "q8690"
+  },
+  {
+    "code": "Q8710",
+    "label": "Hébergement médicalisé",
+    "slug": "q8710"
+  },
+  {
+    "code": "Q8720",
+    "label": "Hébergement social pour personnes handicapées mentales, malades mentales et toxicomanes",
+    "slug": "q8720"
+  },
+  {
+    "code": "Q8730",
+    "label": "Hébergement social pour personnes âgées ou handicapées physiques",
+    "slug": "q8730"
+  },
+  {
+    "code": "Q8790",
+    "label": "Autres activités d’hébergement social",
+    "slug": "q8790"
+  },
+  {
+    "code": "Q8810",
+    "label": "Action sociale sans hébergement pour personnes âgées et pour personnes handicapées",
+    "slug": "q8810"
+  },
+  {
+    "code": "Q8891",
+    "label": "Action sociale sans hébergement pour jeunes enfants",
+    "slug": "q8891"
+  },
+  {
+    "code": "Q8899",
+    "label": "Autre action sociale sans hébergement n.c.a.",
+    "slug": "q8899"
+  },
+  {
+    "code": "R9001",
+    "label": "Arts du spectacle vivant",
+    "slug": "r9001"
+  },
+  {
+    "code": "R9002",
+    "label": "Activités de soutien au spectacle vivant",
+    "slug": "r9002"
+  },
+  {
+    "code": "R9003",
+    "label": "Création artistique",
+    "slug": "r9003"
+  },
+  {
+    "code": "R9004",
+    "label": "Gestion de salles de spectacles",
+    "slug": "r9004"
+  },
+  {
+    "code": "R9101",
+    "label": "Gestion des bibliothèques et des archives",
+    "slug": "r9101"
+  },
+  {
+    "code": "R9102",
+    "label": "Gestion des musées",
+    "slug": "r9102"
+  },
+  {
+    "code": "R9103",
+    "label": "Gestion des sites et monuments historiques et des attractions touristiques similaires",
+    "slug": "r9103"
+  },
+  {
+    "code": "R9104",
+    "label": "Gestion des jardins botaniques et zoologiques et des réserves naturelles",
+    "slug": "r9104"
+  },
+  {
+    "code": "R9200",
+    "label": "Organisation de jeux de hasard et d'argent",
+    "slug": "r9200"
+  },
+  {
+    "code": "R9311",
+    "label": "Gestion d'installations sportives",
+    "slug": "r9311"
+  },
+  {
+    "code": "R9312",
+    "label": "Activités de clubs de sports",
+    "slug": "r9312"
+  },
+  {
+    "code": "R9313",
+    "label": "Activités des centres de culture physique",
+    "slug": "r9313"
+  },
+  {
+    "code": "R9319",
+    "label": "Autres activités liées au sport",
+    "slug": "r9319"
+  },
+  {
+    "code": "R9321",
+    "label": "Activités des parcs d'attractions et parcs à thèmes",
+    "slug": "r9321"
+  },
+  {
+    "code": "R9329",
+    "label": "Autres activités récréatives et de loisirs",
+    "slug": "r9329"
+  },
+  {
+    "code": "S9411",
+    "label": "Activités des organisations patronales et consulaires",
+    "slug": "s9411"
+  },
+  {
+    "code": "S9412",
+    "label": "Activités des organisations professionnelles",
+    "slug": "s9412"
+  },
+  {
+    "code": "S9420",
+    "label": "Activités des syndicats de salariés",
+    "slug": "s9420"
+  },
+  {
+    "code": "S9491",
+    "label": "Activités des organisations religieuses",
+    "slug": "s9491"
+  },
+  {
+    "code": "S9492",
+    "label": "Activités des organisations politiques",
+    "slug": "s9492"
+  },
+  {
+    "code": "S9499",
+    "label": "Activités des organisations associatives n.c.a.",
+    "slug": "s9499"
+  },
+  {
+    "code": "S9511",
+    "label": "Réparation d'ordinateurs et d'équipements périphériques",
+    "slug": "s9511"
+  },
+  {
+    "code": "S9512",
+    "label": "Réparation d'équipements de communication",
+    "slug": "s9512"
+  },
+  {
+    "code": "S9521",
+    "label": "Réparation de produits électroniques grand public",
+    "slug": "s9521"
+  },
+  {
+    "code": "S9522",
+    "label": "Réparation d'appareils électroménagers et d'équipements pour la maison et le jardin",
+    "slug": "s9522"
+  },
+  {
+    "code": "S9523",
+    "label": "Réparation de chaussures et d'articles en cuir",
+    "slug": "s9523"
+  },
+  {
+    "code": "S9524",
+    "label": "Réparation de meubles et d'équipements du foyer",
+    "slug": "s9524"
+  },
+  {
+    "code": "S9525",
+    "label": "Réparation d'articles d'horlogerie et de bijouterie",
+    "slug": "s9525"
+  },
+  {
+    "code": "S9529",
+    "label": "Réparation d'autres biens personnels et domestiques",
+    "slug": "s9529"
+  },
+  {
+    "code": "S9601",
+    "label": "Blanchisserie-teinturerie",
+    "slug": "s9601"
+  },
+  {
+    "code": "S9602",
+    "label": "Coiffure et soins de beauté",
+    "slug": "s9602"
+  },
+  {
+    "code": "S9603",
+    "label": "Services funéraires",
+    "slug": "s9603"
+  },
+  {
+    "code": "S9604",
+    "label": "Entretien corporel",
+    "slug": "s9604"
+  },
+  {
+    "code": "S9609",
+    "label": "Autres services personnels n.c.a.",
+    "slug": "s9609"
+  },
+  {
+    "code": "T9700",
+    "label": "Activités des ménages en tant qu'employeurs de personnel domestique",
+    "slug": "t9700"
+  },
+  {
+    "code": "T9810",
+    "label": "Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre",
+    "slug": "t9810"
+  },
+  {
+    "code": "T9820",
+    "label": "Activités indifférenciées des ménages en tant que producteurs de services pour usage propre",
+    "slug": "t9820"
+  },
+  {
+    "code": "U9900",
+    "label": "Activités des organisations et organismes extraterritoriaux",
+    "slug": "u9900"
+  }
+]
